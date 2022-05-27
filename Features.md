@@ -4,6 +4,7 @@ The main features are:
 3) GPS (**_NOT TO USE AT THE MOMENT_**)
 4) WiFi telemetry system
 5) SD flight data storage
+6) Auto-tune PID parameters
 
 ## **Auto-leveling**
 Compensate the drone oscillations, accordingly to the gyroscope readings.
@@ -26,6 +27,9 @@ Tuning `batteryCurvePendency` you may find the expected altitude hold behavior.
 
 ## **Telemtry and SD**
 See [here](https://github.com/sebastiano123-c/DroneIno/wiki/Telemetry).
+
+## **Auto-tune PID**
+See [here](https://github.com/sebastiano123-c/DroneIno/wiki/PID)
 
 # **Selecting flight mode**
 To select between the three flight modes set the SWC switch of the transmitter to channel 5 and connect the receiver channel to the desired pin (mine is the GPIO 4, see the circuit scheme):
