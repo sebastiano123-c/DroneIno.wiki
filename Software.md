@@ -1,4 +1,4 @@
-#Architecture
+# Architecture
 DroneIno software architecture is organized with two main files: Config.h and main.c.
 
 # The Config.h file
