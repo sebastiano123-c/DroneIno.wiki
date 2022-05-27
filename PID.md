@@ -1,5 +1,4 @@
-
-## **PID manual tuning**
+# **PID manual tuning**
 PID may be different from case to case and plays a very important role in the flight stability.
 PID controls:
 - roll movement;
@@ -8,7 +7,7 @@ PID controls:
 
 <ins>_In the next steps hold the quadcopter with your hand._</ins>
   
-### **Step 1: reset variables**
+## **Step 1: reset variables**
 Go in the [Globals.h](https://github.com/sebastiano123-c/DroneIno/blob/main/DroneIno/Globals.h) file and set
 <pre>
 PID_P_GAIN_ROLL             0.0                     
@@ -22,14 +21,14 @@ PID_D_GAIN_YAW              0.0
 PID_MAX_YAW                 400  
 </pre>
 
-### **Step 2: yaw tuning**
+## **Step 2: yaw tuning**
 Increment the yaw **P** parameter in steps of 0.5, upload the sketch and start the drone. Hold _**firmly**_ in your hand the copter, possibly stay on a soft surface, like a carpet.
 Move the throttle until it seems to take fly and test its movements while the drone is still in safe in your hand.
 Increment the **P** until the drone scrambles. Reduce the **P** at the value it acts quietly.
 
 Do the same with the **I**, incrementing in steps of 0.005.
 
-### **Step 3: roll/pitch tuning**
+## **Step 3: roll/pitch tuning**
 This part must be done in an open space, like your garden.
 You can try to fly your drone and look at its behavior.
 
@@ -44,11 +43,22 @@ Do the same with the **D** and **I**, incrementing in steps of 0.002.
 
 After a while you may observe that the behavior depends widely on the PID parameters, and you may find your own way to set properly these parameters.
 
-## **PID auto-tuning**
-_NOW ON DEVELOPING_
+# **PID auto-tuning**
 If you are tired of manually tune the PIDs of the quadcopter you should try the auto-tuning PID feature. (I recommend you to set at least once the PID manually to see the behaviour of each parameter).
+The PIDs gains are continuously updated by a neural network (NN) and sent to the control system. The architecture of the NN is presented in the following image.
 
-Procedure: Upload the CALIBRATION sketch (as usual by `#define UPLOADED_SKETCH CALIBRATION` in the config.h).
+![PID auto-tuning architecture](https://www.researchgate.net/profile/Dinda-Permatasari/publication/333341554/figure/fig2/AS:774644806205440@1561701122338/Block-Diagram-BPNN-of-Pan-Tilt-Servo.png)
+
+## **Neural network**
+Neural network simulate non linear systems givin very few inputs.
+The NN is composed by three layers: input, hidden and output layers.
+The input layer is composed by 4 neurons: set point, gyroscope readings, the error and the error speed
+The neural network must be trained to output relevant values.
+I used an online back propagation (BP) learning method, the functions are in this [lib](https://github.com/sebastiano123-c/DroneIno/tree/main/lib/BPNN). 
+
+
+## **How to auto-tune PID**
+Upload the CALIBRATION sketch (as usual by `#define UPLOADED_SKETCH CALIBRATION` in the config.h).
 After the initial dialogue, press `p` on the serial monitor. It will print the values of the PID provided by the neural network (NN).
 Now, roll and rotate with your hands (_the motors must be TURNED OFF_) the drone around the three axis to train the NN. 
 You will see that the parameters change. 
