@@ -25,7 +25,7 @@ Tuning `batteryCurvePendency` you may find the expected altitude hold behavior.
 - flight adjustements;
 - if you use ESP32-CAM telemetry, cool plots showing the flight route of DroneIno.
 
-## **Telemtry and SD**
+## **Telemetry and SD**
 See [here](https://github.com/sebastiano123-c/DroneIno/wiki/Telemetry).
 
 ## **Auto-tune PID**
