@@ -1,4 +1,4 @@
-# **Overview**
+The main features are:
 1) Auto-leveling
 2) Altitude hold
 3) GPS (**_NOT TO USE AT THE MOMENT_**)
