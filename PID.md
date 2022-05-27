@@ -47,7 +47,7 @@ After a while you may observe that the behavior depends widely on the PID parame
 If you are tired of manually tune the PIDs of the quadcopter you should try the auto-tuning PID feature. (I recommend you to set at least once the PID manually to see the behaviour of each parameter).
 The PIDs gains are continuously updated by a neural network (NN) and sent to the control system. The architecture of the NN is presented in the following image.
 
-![PID auto-tuning architecture](https://www.researchgate.net/profile/Dinda-Permatasari/publication/333341554/figure/fig2/AS:774644806205440@1561701122338/Block-Diagram-BPNN-of-Pan-Tilt-Servo.png)
+![PID auto-tuning architecture](https://www.mdpi.com/sensors/sensors-16-01429/article_deploy/html/images/sensors-16-01429-g002.png)
 
 ## **Neural network**
 Neural network simulate non linear systems givin very few inputs.
@@ -55,6 +55,8 @@ The NN is composed by three layers: input, hidden and output layers.
 The input layer is composed by 4 neurons: set point, gyroscope readings, the error and the error speed
 The neural network must be trained to output relevant values.
 I used an online back propagation ([BP](https://ieeexplore.ieee.org/abstract/document/8711864?casa_token=nNSTnIzV2pgAAAAA:gUgufp3ZQUK4LI0KIL-O82qP37pqxUCWW9m2jjZNu-OwocdGd5XzIk15_gERvh70LP_ESG8)) learning method, the functions are in this [lib](https://github.com/sebastiano123-c/DroneIno/tree/main/lib/BPNN). 
+
+![BPNN architecture](https://media.springernature.com/lw685/springer-static/image/art%3A10.1007%2Fs12541-021-00523-z/MediaObjects/12541_2021_523_Fig6_HTML.png)
 
 DroneIno uses two NN, one for the roll (pitch) and one for the yaw.
 
