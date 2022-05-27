@@ -1,21 +1,5 @@
 <!-- image -->
-<pre align=center>
-    |                      |   
-    |                      |   
- ---4---                ---1---
-    |\                    /|   
-    | \                  / |   
-       \                /      
-         ---------------       
-         |  DRONEINO!  |       
-         ---------------       
-       /                \      
-    | /                  \ |   
-    |/                    \|   
- ---3---                ---2---
-    |                      |   
-    |                      |   
-</pre>
+![](https://github.com/sebastiano123-c/DroneIno/blob/main/images/ProfileImage.jpg)
 
 <!-- title -->
 <h1 align="center">
@@ -37,7 +21,10 @@ Thus, *test it first without propellers*.
 Read carefully this documentation before starting to fly.
 Make sure to do all the passages described here below.
 
-# **Table of contents**
+## **_New update_**
+Auto-tune the PID using an artificial neural network, take a [look](https://github.com/sebastiano123-c/DroneIno/wiki/PID#pid-auto-tuning). 
+
+# **Contents**
 - [**Overview**](https://github.com/sebastiano123-c/DroneIno/wiki/Overview)
 - [**Features**](https://github.com/sebastiano123-c/DroneIno/wiki/Features)
 - [**Hardware and housing**](https://github.com/sebastiano123-c/DroneIno/wiki/Hardware-and-housing)
