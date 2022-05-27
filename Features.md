@@ -29,7 +29,7 @@ Tuning `batteryCurvePendency` you may find the expected altitude hold behavior.
 See [here](https://github.com/sebastiano123-c/DroneIno/wiki/Telemetry).
 
 ## **Auto-tune PID**
-See [here](https://github.com/sebastiano123-c/DroneIno/wiki/PID)
+See [here](https://github.com/sebastiano123-c/DroneIno/wiki/PID#pid-auto-tuning).
 
 # **Selecting flight mode**
 To select between the three flight modes set the SWC switch of the transmitter to channel 5 and connect the receiver channel to the desired pin (mine is the GPIO 4, see the circuit scheme):
