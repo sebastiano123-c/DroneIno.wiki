@@ -1,6 +1,7 @@
+#Architecture
 DroneIno software architecture is organized with two main files: Config.h and main.c.
 
-# The Config.h
+# The Config.h file
 ## Overview
 Take a look at the [Config.h](https://github.com/sebastiano123-c/DroneIno/tree/main/DroneIno/src/Config.h) file where you can set the hardware components, the battery minimum voltage, the sensors you use and others.
 
