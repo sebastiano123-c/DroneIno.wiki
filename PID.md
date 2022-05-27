@@ -54,8 +54,9 @@ Neural network simulate non linear systems givin very few inputs.
 The NN is composed by three layers: input, hidden and output layers.
 The input layer is composed by 4 neurons: set point, gyroscope readings, the error and the error speed
 The neural network must be trained to output relevant values.
-I used an online back propagation (BP) learning method, the functions are in this [lib](https://github.com/sebastiano123-c/DroneIno/tree/main/lib/BPNN). 
+I used an online back propagation ([BP](https://ieeexplore.ieee.org/abstract/document/8711864?casa_token=nNSTnIzV2pgAAAAA:gUgufp3ZQUK4LI0KIL-O82qP37pqxUCWW9m2jjZNu-OwocdGd5XzIk15_gERvh70LP_ESG8)) learning method, the functions are in this [lib](https://github.com/sebastiano123-c/DroneIno/tree/main/lib/BPNN). 
 
+DroneIno uses two NN, one for the roll (pitch) and one for the yaw.
 
 ## **How to auto-tune PID**
 Upload the CALIBRATION sketch (as usual by `#define UPLOADED_SKETCH CALIBRATION` in the config.h).
@@ -70,9 +71,3 @@ On the serial will appear the estimated weights and biases. If they are ALL zero
 Once you have calculated your weights, set in the config.h file AUTOTUNE_PID_GYROSCOPE to true and upload the FLIGHT_CONTROLLER sketch.
 The weights are automatically taken from the memory, so you do not need to train the NN anymore.
 Now DroneIno can fly.
-
-### **How auto-tuning works: back propagation (BP) neural network (NN)**
-There are two NN, one for the roll (pitch) and one for the yaw.
-I have used the back propagation ([BP](https://ieeexplore.ieee.org/abstract/document/8711864?casa_token=nNSTnIzV2pgAAAAA:gUgufp3ZQUK4LI0KIL-O82qP37pqxUCWW9m2jjZNu-OwocdGd5XzIk15_gERvh70LP_ESG8)) online gradient descent learning method.
-
-(_TODO: spiegazione_)
