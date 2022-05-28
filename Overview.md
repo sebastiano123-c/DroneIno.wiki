@@ -1,3 +1,5 @@
+![](https://github.com/sebastiano123-c/DroneIno/blob/main/images/DocsImage.jpg)
+
 Based on the [YMFC](https://github.com/F4b1-/YMFC-AL-Flight-Controller-improved) project, DroneIno allows you to control a quadcopter with:
 * ESP32 D1 R32 board, like [this](https://github.com/sebastiano123-c/Motorize-a-1980-telescope/blob/main/Setup/D1%20R32%20Board%20Pinout.pdf);
 * gyroscope MPU6050;
