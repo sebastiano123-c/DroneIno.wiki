@@ -1,5 +1,5 @@
 <!-- image -->
-![](https://github.com/sebastiano123-c/DroneIno/blob/main/images/DocsImage.jpg)
+![](https://github.com/sebastiano123-c/DroneIno/blob/main/images/ProfileImage.jpg)
 
 <!-- title -->
 <h1 align="center">
