@@ -1,4 +1,4 @@
-## **ESP32 D1 R32 - Circuit scheme**
+## **Solution 1: ESP32 D1 R32 - Circuit scheme**
 The power is supplied by the 11.1V 2200mAh (3800 should be better) 3s 20C LiPo battery.
 The battery powers the motors and the ESP32.
 Battery voltage is measured by GPIO-39 using a voltage divider with R1 = 5.1 kOhm and R2 = 1.55 kOhm.
@@ -52,7 +52,7 @@ The resistance R3 = 330 Ohm is used for the LED.
     +----------------------------------------------+                                                             
 ```
 
-## **ESP32 DevKit V1 - Circuit scheme**
+## **Solution 2: ESP32 DevKit V1 - Circuit scheme**
 The ESP32 DevKit seems to offer a more compact solution, if you are looking to compactness.
 The battery specifications are the same as before.
 Here I use a 1n4007 diode D1, which drops the battery voltage about 0.7V.
