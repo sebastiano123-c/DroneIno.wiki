@@ -102,6 +102,9 @@ _Note_: with this scheme BE VERY CAREFUL, when connecting the USB cable disconne
    | +----------------+---+-----------------------+ |                                                      
    +------------------------------------------------+                                                     
 ```
+I also put the pinout of the ESP32 DevKit V1 here below.
+
+![ESP32 DevKit V1 pinout](https://github.com/sebastiano123-c/DroneIno/blob/main/images/ESP32-DevKit-pinout.jpg)
 
 After building the circuit, place it on the drone and proceed with the following passages.
 
