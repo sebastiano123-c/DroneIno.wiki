@@ -50,7 +50,7 @@ The resistance R3 = 330 Ohm is used for the LED.
     | |  #gyro #       | (LEDf)                    |              |   ##ESC-4##                                  .
     | +----------------+--+------------------------|--------------+                                              .
     +----------------------------------------------+                                                             .
-'''
+```
 
 ## **ESP32 DevKit V1 - Circuit scheme**
 The ESP32 DevKit seems to offer a more compact solution, if you are looking to compactness.
@@ -64,7 +64,7 @@ Otherwise, take a look at the [batteryCalc](https://github.com/sebastiano123-c/D
 For the LEDs, R3 = 330Ohm.
 
 _Note_: with this scheme BE VERY CAREFUL, when connecting the USB cable disconnect the battery otherwise the battery will be damaged.
-<pre>
+```
     LEGEND:                                                 +---+-----R1-----+                              
     X-  = disconnected                                      |   |            |                               
     -+- = sold cables                                       |   R2           |           ____________________
@@ -101,7 +101,7 @@ _Note_: with this scheme BE VERY CAREFUL, when connecting the USB cable disconne
    | |   #gyro#        | (LED)                    | |               ##ESC-4##                              
    | +----------------+---+-----------------------+ |                                                      
    +------------------------------------------------+                                                     
-</pre>
+```
 
 After building the circuit, place it on the drone and proceed with the following passages.
 
