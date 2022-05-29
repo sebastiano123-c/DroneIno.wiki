@@ -13,7 +13,7 @@ The reason is that ESP32 VIN+ should never be supplied more than 12V.
 *Please note that a circuit involving a diode (lighter than a Vreg) is reported in Appendix B.*
 
 The resistance R3 = 330 Ohm is used for the LED. 
-<pre>
+```
     LEGEND:                                                 +-----+-------R1-----+                               
     X-  = disconnected                                      |     |              |                               .
     -+- = sold cables                                       |     R2             |         _____________________ .
@@ -50,7 +50,7 @@ The resistance R3 = 330 Ohm is used for the LED.
     | |  #gyro #       | (LEDf)                    |              |   ##ESC-4##                                  .
     | +----------------+--+------------------------|--------------+                                              .
     +----------------------------------------------+                                                             .
-</pre>
+'''
 
 ## **ESP32 DevKit V1 - Circuit scheme**
 The ESP32 DevKit seems to offer a more compact solution, if you are looking to compactness.
