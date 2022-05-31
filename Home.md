@@ -25,8 +25,7 @@ Make sure to do all the passages described here below.
 Auto-tune the PID using an artificial neural network, take a [look](https://github.com/sebastiano123-c/DroneIno/wiki/PID#pid-auto-tuning). 
 
 # **Contents**
-- [**Overview**](https://github.com/sebastiano123-c/DroneIno/wiki/Overview)
-- [**Features**](https://github.com/sebastiano123-c/DroneIno/wiki/Features)
+- [**Overview & Features**](https://github.com/sebastiano123-c/DroneIno/wiki/Overview)
 - [**Hardware and housing**](https://github.com/sebastiano123-c/DroneIno/wiki/Hardware-and-housing)
 - [**Software**](https://github.com/sebastiano123-c/DroneIno/wiki/Software)
 - [**PID**](https://github.com/sebastiano123-c/DroneIno/wiki/PID)
