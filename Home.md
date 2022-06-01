@@ -29,7 +29,7 @@ Auto-tune the PID using an artificial neural network, take a [look](https://gith
 - [**Hardware and housing**](https://github.com/sebastiano123-c/DroneIno/wiki/Hardware-and-housing)
 - [**Software**](https://github.com/sebastiano123-c/DroneIno/wiki/Software)
   - [**Architecture**](https://github.com/sebastiano123-c/DroneIno/wiki/Architecture)
-  -  [**PID**](https://github.com/sebastiano123-c/DroneIno/wiki/PID)
+  - [**PID**](https://github.com/sebastiano123-c/DroneIno/wiki/PID)
     - [**Manual PID**](https://github.com/sebastiano123-c/DroneIno/wiki/PID#pid-manual-tuning)
     - [**Auto-tune PID with neural network**](https://github.com/sebastiano123-c/DroneIno/wiki/PID#pid-auto-tuning)
   - [**Telemetry**](https://github.com/sebastiano123-c/DroneIno/wiki/Telemetry)
