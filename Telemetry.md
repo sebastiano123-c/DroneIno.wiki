@@ -4,24 +4,24 @@ Use it to fine-tune your PID or fix gyroscope set point and altitude hold PID pa
 
 Using this app, you can adjust on the fly these parameters and much more.
 
-## **Connection using only ESP32**
+# **Connection using only ESP32**
 Exploiting the ESP32 native WiFi access point (AP), DroneInoTelemetry web app promises to be very smart in terms of time savings and feedback.
 
 After connecting to DroneInoTelemetry network using the password `DroneIno`, dial in your browser's search bar `292.168.4.1`.
 That's it.
 You don't have to download anything, it's just there.
 
-## **Connection using ESP32-CAM**
+# **Connection using ESP32-CAM**
 Now on developing, the ESP32-CAM promises to be the best solution for the telemetry.
 <!-- Without it, it is only possible to set PID parameters. -->
 With the ESP32-CAM, the flying experience will be much more interactive.
 See the complete [esp32-cam-telemetry](https://github.com/sebastiano123-c/Esp32-cam-telemetry) repo for more information.
 
-Features:
-- on flight camera streaming;
-- set camera settings;
-- set PID parameters;
-- pitch, roll, altitude pressure, flight mode and battery telemetry system.
+## **Features**
+- On flight camera streaming;
+- Set camera settings;
+- Set PID parameters;
+- Pitch, roll, altitude pressure, flight mode and battery telemetry system.
 
 First of all, upload the [WiFiTelemetry](https://github.com/sebastiano123-c/DroneIno/tree/main/WiFiTelemetry) sketch to your ESP32-CAM.
 
@@ -42,7 +42,7 @@ If you want to save *automatically* the PID parameters, you'll need to insert a 
 
 _Note 2:_ DroneIno signals the correct interpretation of the message with a led blinking.
 
-### **SD card for data storage**
+## **SD card for data storage**
 You can also save your flight data on a SD card. All you need is:
 - a SD card formatted in FAT32 to put into your ESP32-CAM;
 - create a folder named `src`;
