@@ -1,8 +1,15 @@
-# Architecture
 DroneIno software architecture is organized with two main files: Config.h and main.c.
 
-# The Config.h file
-## Overview
+# **The main.c file**
+The main file is the skeleton of the software. It has three configurations:
+-SETUP: used to save in the processor memory the orientation of the controller levers and verify the orientation of the gyroscope in space.
+-CALIBRATION: utilized to verify the correct reading of all the sensors, verify the right rotation of the props, calibrate the weight of the props, and, finally, train the neural network.
+-FLIGHT_CONTROLLER: is the actual flight controller and manages all the features defined in the previous chapter.
+
+The functions are all defined in the [/include](https://github.com/sebastiano123-c/DroneIno/tree/main/include) directory, while the [/lin/BPNN](https://github.com/sebastiano123-c/DroneIno/tree/main/lib/BPNN/src) library defines the neural network's functions.
+
+# **The Config.h file**
+## **Overview**
 Take a look at the [Config.h](https://github.com/sebastiano123-c/DroneIno/tree/main/DroneIno/src/Config.h) file where you can set the hardware components, the battery minimum voltage, the sensors you use and others.
 
 ## **Pinmap**
