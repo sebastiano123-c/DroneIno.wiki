@@ -29,11 +29,13 @@ Auto-tune the PID using an artificial neural network, take a [look](https://gith
 - [**Hardware and housing**](https://github.com/sebastiano123-c/DroneIno/wiki/Hardware-and-housing)
 - [**Software**](https://github.com/sebastiano123-c/DroneIno/wiki/Software)
   - [**Architecture**](https://github.com/sebastiano123-c/DroneIno/wiki/Architecture)
-  -  <details><summary>[**PID**](https://github.com/sebastiano123-c/DroneIno/wiki/PID)</summary>
+  -  <details>
+<summary>[**PID**](https://github.com/sebastiano123-c/DroneIno/wiki/PID)</summary>
     - [**Manual PID**](https://github.com/sebastiano123-c/DroneIno/wiki/PID#pid-manual-tuning)
     - [**Auto-tune PID with neural network**](https://github.com/sebastiano123-c/DroneIno/wiki/PID#pid-auto-tuning)
     </details>
-  - <details><summary>[**Telemetry**](https://github.com/sebastiano123-c/DroneIno/wiki/Telemetry)</summary>
+  - <details>
+<summary>[**Telemetry**](https://github.com/sebastiano123-c/DroneIno/wiki/Telemetry)</summary>
     - [**DroneIno web app**](https://github.com/sebastiano123-c/DroneIno/wiki/Telemetry#droneinotelemetry-web-app)
     - [**Connection using native ESP32 wifi**](https://github.com/sebastiano123-c/DroneIno/wiki/Telemetry#connection-using-only-esp32)
     - [**Connection using ESP32 CAM**](https://github.com/sebastiano123-c/DroneIno/wiki/Telemetry#connection-using-esp32-cam)
